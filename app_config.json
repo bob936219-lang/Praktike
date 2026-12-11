@@ -1,0 +1,6 @@
+{
+  "image": "spp-image:latest",
+  "env": {
+    "APP_MODE": "production"
+  }
+}
